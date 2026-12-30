@@ -1,0 +1,127 @@
+{
+ "launcher": {
+  "version": "1.5.0",
+  "win": {
+   "h": "3379e85806ea8154d2e6f1b3cc0eaa3fa9a6e47683927fa8e39c0d8f269a60e1",
+   "n": 96147126
+  },
+  "apk": {
+   "h": "0a3bbfcf555ce1cfd55e4390d2e673badceda8eb1ee2d4260c0ebea1d5cbfc8e",
+   "n": 612399
+  }
+ },
+ "spiele": [
+  {
+   "id": "no-intermission",
+   "paket": "de.leonix.nointermission",
+   "name": "NO INTERMISSION",
+   "bild": "launcher-no-intermission.jpg",
+   "text": "Ein Autokino im Wald. 1973 verschwand hier in einer Nacht das ganze Publikum. Du legst den Film ein. Solange er läuft, bleibt er sitzen.",
+   "mehr": {
+    "zeit": "Spielzeit: etwa anderthalb Stunden",
+    "unter": "Autokino Starlite, seit 1973 zu",
+    "absaetze": [
+     "1973 verschwand im Autokino Starlite in einer Nacht das ganze Publikum. Du bist der neue Filmvorführer. Am ersten Abend stehst du an der Snackbar, bedienst jedes Mal andere Gäste, und alles ist normal.",
+     "Dann fällt dir auf, dass hinten am Waldrand jemand sitzt. Jemand Großes. Solange der Film läuft, bleibt er sitzen.",
+     "Sieben Nächte, drei Enden. Auf dem Gelände liegen acht Tonbänder. Wer alle findet, kann das Spiel anders beenden."
+    ],
+    "blut": "Zusammen spielen (Beta): bis zu fünf Leute mit Sprachchat, PC und Handy gemischt. Wen Toby erwischt, der sieht durch seine Augen und kann die anderen warnen."
+   }
+  },
+  {
+   "id": "nobody-hired-him",
+   "paket": "de.leonix.nobodyhiredhim",
+   "name": "NOBODY HIRED HIM",
+   "bild": "launcher-nobody-hired-him.jpg",
+   "text": "Winter Special (Beta). Heiligabend, du passt auf deinen kleinen Bruder auf. Der gemietete Weihnachtsmann ist da. Dann ruft die Agentur an: Er war noch gar nicht bei euch.",
+   "mehr": {
+    "zeit": "Winter Special (Beta)",
+    "unter": "Heiligabend, kurz vor acht",
+    "absaetze": [
+     "Heiligabend 1989. Eure Eltern stecken im Schneesturm fest, und du passt auf deinen kleinen Bruder Ben auf. Um acht klingelt der gemietete Weihnachtsmann.",
+     "Dann ruft die Agentur an. Ihr einziger Weihnachtsmann ist in den Graben gerutscht. Er war noch gar nicht bei euch.",
+     "Eine Nacht, sieben Kapitel, drei Enden. Nimm die Glöckchen von den Türen, halt das Feuer am Brennen und hol dir den Autoschlüssel, während er schläft."
+    ],
+    "blut": "Zusammen spielen (Beta): bis zu fünf Leute mit Sprachchat, PC und Handy gemischt. Wer erwischt wird, landet im Sack, schaut ihm über die Schulter und muss herausgeschnitten werden."
+   }
+  },
+  {
+   "id": "one-seat-left",
+   "paket": "de.leonix.oneseatleft",
+   "name": "ONE SEAT LEFT",
+   "bild": "launcher-one-seat-left.jpg",
+   "text": "BETA: NOCH VIELE BUGS. Eine Tankstelle im Wald. Jede Nacht um 2:22 Uhr hält ein Bus, der seit 1979 auf dem Grund des Sees liegt. Ein Platz ist noch frei.",
+   "mehr": {
+    "zeit": "BETA: NOCH VIELE BUGS",
+    "unter": "Kestrel Gas, 2:22 Uhr",
+    "absaetze": [
+     "Kestrel Gas ist die letzte Tankstelle vor dem See. Jede Nacht um 2:22 Uhr hält hier ein Bus, der seit 1979 auf dem Grund liegt. Einundzwanzig Fahrgäste sitzen darin. Ein Platz ist frei.",
+     "Der Schaffner steht an der Tür, solange der Zapfhahn läuft. Geht er aus, kommt er herein.",
+     "Sieben Nächte, drei Enden. Und hinten im Wald stehen die Autos von allen, die den Job vor dir hatten."
+    ],
+    "blut": "Zusammen spielen (Beta): bis zu fünf Leute mit Sprachchat, PC und Handy gemischt. Wer erwischt wird, sitzt im Bus und braucht eine Rückfahrkarte."
+   },
+   "warnung": "BETA: NOCH VIELE BUGS",
+   "warntext": "Dieses Spiel ist nicht fertig. Es kann hängen, ruckeln oder komisch aussehen. Wenn dich das nicht stört: viel Spaß."
+  }
+ ],
+ "hilfe": {
+  "windows": [
+   [
+    "„Der Computer wurde durch Windows geschützt“",
+    [
+     "Diese Meldung zeigt Windows bei jedem Programm, das keine gekaufte Unterschrift hat und das noch nicht viele Leute geladen haben. Unsere Programme haben keine, weil sie jedes Jahr Geld kostet. Die Meldung heißt nicht, dass etwas gefunden wurde.",
+     "Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“."
+    ]
+   ],
+   [
+    "Der Browser sagt, die Datei wird selten heruntergeladen",
+    [
+     "Das ist dieselbe Prüfung, nur im Browser. Geh in der Liste der Downloads auf die drei Punkte neben der Datei und wähl „Beibehalten“."
+    ]
+   ],
+   [
+    "Mein Virenscanner meldet einen Fund",
+    [
+     "Steht dort ein bestimmter Name, dann starte die Datei nicht und schreib uns, was genau da steht. Du kannst solange im Browser spielen, dabei wird nichts installiert."
+    ]
+   ],
+   [
+    "Das Spiel lässt sich nicht aktualisieren",
+    [
+     "Beende das Spiel zuerst ganz und drück dann noch einmal auf „Aktualisieren“. Deine Spielstände liegen getrennt davon und bleiben."
+    ]
+   ]
+  ],
+  "android": [
+   [
+    "„Unbekannte Apps dürfen nicht installiert werden“",
+    [
+     "Android fragt das bei jeder App, die nicht aus dem Play Store kommt. Tipp auf „Einstellungen“, erlaub es für die angezeigte App und geh zurück.",
+     "Die Frage kommt zweimal: einmal für den Browser, wenn du den Launcher lädst, und einmal für den Launcher, wenn er das erste Spiel installiert. Du kannst die Erlaubnis danach in den Einstellungen wieder ausschalten."
+    ]
+   ],
+   [
+    "Play Protect möchte die App scannen oder warnt",
+    [
+     "Play Protect kennt unsere Apps nicht, weil sie nicht bei Google angemeldet sind. Lass den Scan zu. Der Launcher installiert selbst nichts mehr. Er öffnet nur den Download in deinem Browser, und Android fragt dich wie immer.",
+     "Blockiert Play Protect die App ganz oder nennt einen Schädling, dann lass es an und installier die Datei nicht. Schreib uns, dann sehen wir nach."
+    ]
+   ],
+   [
+    "Beim Aktualisieren geht ein Fenster auf und gleich wieder zu",
+    [
+     "Manche Handys schließen das Installationsfenster beim ersten Mal sofort wieder. Mit der Datei hat das nichts zu tun. Öffne deine Downloads und tipp die Datei noch einmal an."
+    ]
+   ],
+   [
+    "Was dürfen die Apps?",
+    [
+     "Die Spiele nutzen das Internet und das Mikrofon. Das Mikrofon ist nur für den Sprachchat beim Zusammenspielen, und Android fragt dich vorher. Der Launcher braucht nur das Internet. Löschen kannst du sie in den Einstellungen deines Handys, der Knopf bringt dich hin."
+    ]
+   ]
+  ],
+  "fuss": "Die Spiele enthalten plötzliche Schreckmomente, laute Schreie, etwas Blut und flackernde Lichter. © 2026 Leonix Studios",
+  "info": "DAS SILVESTER-GAME KOMMT AM SONNTAG, DEN 3. JANUAR!"
+ }
+}

@@ -1,0 +1,129 @@
+{
+"version": "5.4",
+"neu": [
+"Läuft viel flüssiger: die Grafik passt sich deinem Gerät an",
+"Vorspann ruckelt nicht mehr"
+],
+"dateien": [
+{
+"p": "code/423d9b58c622e7.bin",
+"n": 36973,
+"h": "7879ef99d6febd5986d8b45d16107f2d904db055c8b4815c4a5174854c437d74"
+},
+{
+"p": "code/7085d0797f4612.bin",
+"n": 40435,
+"h": "c09a8028bd41f838729e2b690ad3cdab5ca232020c1a08f7c423db45a60002a2"
+},
+{
+"p": "code/74a0670acf7a80.bin",
+"n": 1016,
+"h": "84429ceef33d1aa1a8eddff13f81ac77027c459a0c4bab9188978dbd8d20b089"
+},
+{
+"p": "code/8a3a1687d87da3.bin",
+"n": 1026,
+"h": "7b1736b08f9ec1f7d0f0b0298d1f43d993ed92c80f4e2387dd26fdd760f8ca91"
+},
+{
+"p": "code/9164a6a452655a.bin",
+"n": 1745834,
+"h": "54e634485069425964d89a54d7fb5f197021823505a627063df12cac1dc9e54f"
+},
+{
+"p": "code/a177f4f3dc5b3c.bin",
+"n": 273707,
+"h": "66bb1657f1046cffa1ea5d0346fae17d2e9476285074feb297c91158a2ea9e02"
+},
+{
+"p": "code/a67754abb4d1e5.bin",
+"n": 619775,
+"h": "6272979fdafaef11040722d197426e7d508729a1d9a1253ef9598ab1c3ff6f3a"
+},
+{
+"p": "code/a8cff0a88d72f9.bin",
+"n": 2875301,
+"h": "338760cd091cca21ff76be6c87f4453bdc0d28d70cec8fcf1c38c59f945b8aa0"
+},
+{
+"p": "code/aef28bc825a263.bin",
+"n": 15522,
+"h": "6c57725e1deec367ef5cfbf8331eeaf171ba3c35688e32f1e0e577c760624b0d"
+},
+{
+"p": "code/e6ff44a85967a2.bin",
+"n": 1057,
+"h": "7ebe6636135b7ba686c3c3c40a41276f31eda34396567c6f96222412e0fb3e26"
+},
+{
+"p": "code/ebd5e18a6fd2d2.bin",
+"n": 482419,
+"h": "055a46133c9182045cee3bd57ad3fbc6a295f52b699912eb4952fc66ea32503f"
+},
+{
+"p": "code/f39f8af902d147.bin",
+"n": 1209,
+"h": "58c8de4e860ac5d8f9d017c6456af3363caa3c21596c68d3e6c7f0442ef8f4af"
+},
+{
+"p": "code/f44d34543a013f.bin",
+"n": 417772,
+"h": "bd8bcc223c019dc20e2eb7c16ae96e01ea7bc4a3d7cde9fd782165fc02d9d8bf"
+},
+{
+"p": "code/ff37e50203830a.bin",
+"n": 1062,
+"h": "45c61b6fc1d1ce477042e573e8f6a36dffb7be32305f43ba7a79493e46ac4d04"
+},
+{
+"p": "code/start.js",
+"n": 206672,
+"h": "1db22e9b2bef72acee1066fd8c027823ec324cac44218c9da5dcd232c35135c9"
+},
+{
+"p": "index.html",
+"n": 113623,
+"h": "005329b85c355863cfeebb300a35db630abe22710f248d1ef7a833ba2e68f063"
+},
+{
+"p": "lib/LICENSE-three.txt",
+"n": 1081,
+"h": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+},
+{
+"p": "lib/addons/objects/Reflector.js",
+"n": 7043,
+"h": "012ecf98f5fc9bd262871e33d79392a25c04c2573ed68852eb3b8d2d39f9808b"
+},
+{
+"p": "lib/three.js",
+"n": 691648,
+"h": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
+},
+{
+"p": "schrift/LICENSE-Barlow.txt",
+"n": 4377,
+"h": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+},
+{
+"p": "schrift/b500.woff2",
+"n": 21292,
+"h": "e8cdddcef568ba4cef55cdd77a45cf3591ff016e9f442b526ea59db961a9de1e"
+},
+{
+"p": "schrift/b600.woff2",
+"n": 22264,
+"h": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7"
+},
+{
+"p": "schrift/b700.woff2",
+"n": 22388,
+"h": "7b0a1a64379e090390b827e6ec2a31d8829e4cba228c5d779184edb73bad8edf"
+},
+{
+"p": "thumb.jpg",
+"n": 53354,
+"h": "baac1a4546326320f5fb5f025aca1452fb5505a41f615c9659dacb0427a35cc9"
+}
+]
+}

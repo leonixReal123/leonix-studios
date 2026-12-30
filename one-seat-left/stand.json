@@ -1,0 +1,139 @@
+{
+"version": "0.9",
+"neu": [
+"Die Stimmen sind wieder da",
+"Das Menü ist viel schneller da"
+],
+"dateien": [
+{
+"p": "code/0ee845f5f98bcb.bin",
+"n": 619775,
+"h": "a1c89e60b981a0476239e60b9791b63acf57678be3d0c9d29a6c01197883146a"
+},
+{
+"p": "code/0f5005bb4f67ac.bin",
+"n": 1034,
+"h": "bdb3950717dfc9a49bdc8fb7c4317ef7432fd344989f062fee7de9365ad3bf17"
+},
+{
+"p": "code/13b20dfebed2ec.bin",
+"n": 9495,
+"h": "a63daa8b2299658cc1ec0b5f7dc49715cf6f801fa153f80e2d9bf96c64b6db72"
+},
+{
+"p": "code/4435d5e0793d05.bin",
+"n": 1043,
+"h": "0d6b4f5eef9ac13200b88061eca68dcfc87597b83ad22e80b9ebb79e36437e8a"
+},
+{
+"p": "code/53819183b5a772.bin",
+"n": 40435,
+"h": "b03dc249d82c34022f050d2f927e9198f5a210353278b130f33183f726d5e9e1"
+},
+{
+"p": "code/5f975587ecbe71.bin",
+"n": 15473,
+"h": "819993bb45ed829d0c31c4d25b942f3af4c5f7cf8adc465e613b026c208036af"
+},
+{
+"p": "code/6fdcc2e07e5b5c.bin",
+"n": 273707,
+"h": "3532d778ba0984d31d1d4cbf9ba6b9a8574398f075b3bcb2560aac1dc8deddb0"
+},
+{
+"p": "code/760cad3c1ae260.bin",
+"n": 1061,
+"h": "5d620b84d660d07d80cada8b56c5eea2ef3ce882d0643d50e4548a59c0032bb5"
+},
+{
+"p": "code/78881825c1f301.bin",
+"n": 853762,
+"h": "4dad86d7f272b4e53fa7d449abee9362dfa52deed90b962bf8bfdf3c48a9ec94"
+},
+{
+"p": "code/a104410b9b3b5c.bin",
+"n": 482419,
+"h": "a9b611aa5b7fb98eeda6aa9a59cc3c80c9116ce16ec64b8c713de3206187f5ea"
+},
+{
+"p": "code/a76296f8314b1f.bin",
+"n": 1907987,
+"h": "36494024524d46f9f492e1f0acb156375fc02e995236f956455d6fca38bc9195"
+},
+{
+"p": "code/ce061c73906930.bin",
+"n": 1182,
+"h": "96020e76b59d7942c44d0f1c6a000e156a8034b75e1ec7dcdaefe714e5080858"
+},
+{
+"p": "code/d399c92fdec127.bin",
+"n": 993,
+"h": "766d94e0365c2ccb9d0c21bcdad6fe2aa32fd433e00f66ac20a4fdd5fb510f27"
+},
+{
+"p": "code/d62f6f63c71ebe.bin",
+"n": 36973,
+"h": "0abcd0969b1762d6a4311abd9f5fd3e80b43c49891131a723ed27b3d8362ed5a"
+},
+{
+"p": "code/fe51e0893e9e62.bin",
+"n": 2919967,
+"h": "a3fa7886cb4c22460c6aebab6e077390b67bb28449ce43d3130df6db6ae4bbeb"
+},
+{
+"p": "code/start.js",
+"n": 220262,
+"h": "4c7a2d4b3991513ab411b6bb4c3c42f6c2a5ac10453ca0c3c34e80be54fed5df"
+},
+{
+"p": "index.html",
+"n": 118427,
+"h": "4c183b376e17ee86a08c98d435f3bf2a85ad045b6af85a526b12058767995492"
+},
+{
+"p": "lib/LICENSE-peerjs.txt",
+"n": 1108,
+"h": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397"
+},
+{
+"p": "lib/LICENSE-three.txt",
+"n": 1081,
+"h": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+},
+{
+"p": "lib/addons/objects/Reflector.js",
+"n": 7043,
+"h": "012ecf98f5fc9bd262871e33d79392a25c04c2573ed68852eb3b8d2d39f9808b"
+},
+{
+"p": "lib/three.js",
+"n": 691648,
+"h": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7"
+},
+{
+"p": "schrift/LICENSE-Barlow.txt",
+"n": 4377,
+"h": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+},
+{
+"p": "schrift/b500.woff2",
+"n": 21292,
+"h": "e8cdddcef568ba4cef55cdd77a45cf3591ff016e9f442b526ea59db961a9de1e"
+},
+{
+"p": "schrift/b600.woff2",
+"n": 22264,
+"h": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7"
+},
+{
+"p": "schrift/b700.woff2",
+"n": 22388,
+"h": "7b0a1a64379e090390b827e6ec2a31d8829e4cba228c5d779184edb73bad8edf"
+},
+{
+"p": "thumb.jpg",
+"n": 72088,
+"h": "fe47f56635bad60ecf860c6420899315eba55b2a4d5a39a634f5ee75a168ce50"
+}
+]
+}
